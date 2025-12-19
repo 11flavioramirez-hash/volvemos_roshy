@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Solo dime que sí 💖</title>
+
+<style>
+    body {
+        background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+    }
+
+    .box {
+        background: white;
+        padding: 40px;
+        border-radius: 25px;
+        text-align: center;
+        width: 400px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        color: #ff4d6d;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+    }
+
+    button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        cursor: pointer;
+        position: relative;
+    }
+
+    #si {
+        background: #ff4d6d;
+        color: white;
+        margin-right: 15px;
+    }
+
+    #no {
+        background: #ccc;
+        color: black;
+        position: absolute;
+    }
+
+    #mensaje {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #ff4d6d;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Hola 💕</h1>
+    <p>
+        No soy perfecto se que cometi muchos errores,<br>
+        pero contigo quiero intentar algo bonito 💖
+    </p>
+
+    <p>¿Quieres volver a intentarlo conmigo roshy? 🌹</p>
+
+    <button id="si" onclick="aceptar()">Sí 💘</button>
+    <button id="no" onmouseover="escapar()">No 🙈</button>
+
+    <div id="mensaje"></div>
+</div>
+
+<script>
+    function aceptar() {
+        document.getElementById("mensaje").innerHTML =
+            "Sabía que dirías que sí 💖✨ Prometo hacerte sonreír todos los días.";
+    }
+
+    function escapar() {
+        let x = Math.random() * 250 - 100;
+        let y = Math.random() * 150 - 80;
+
+        const noBtn = document.getElementById("no");
+        noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+</script>
+
+</body>
+</html>
